@@ -87,7 +87,7 @@ const Footer = () => {
                     <span className="text-xs">📍</span>
                   </div>
                   <p className="text-white/90 text-sm leading-relaxed">
-                    Hope BTC Training Center Suite 50, Unimix House, Abbey Road
+                    Hope BTC Training Center Suite 31, Unimix House, Abbey Road
                     London NW10 7TR United Kingdom
                   </p>
                 </div>

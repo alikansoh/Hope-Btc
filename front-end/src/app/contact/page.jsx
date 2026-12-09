@@ -98,7 +98,7 @@ const ContactUsPage = () => {
       title: "Address",
       details: [
         "Hope BTC Training Center",
-        "suite 50",
+        "Suite 31",
         "Unimix House, Abbey Road",
         "London NW10 7TR",
         "United Kingdom"
